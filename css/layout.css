@@ -1,0 +1,213 @@
+/*CONTENEDOR APP-----------------------------------*/
+
+.app{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+/*ESCENARIO JARDIN---------------------------------*/
+
+.escenario { 
+    position: absolute;
+    width: max(100vw, 177.7778dvh);
+   /* width: 100%; Si dejo esto asi al ponerlo a mitad de la pantalla se ve mal*/
+    /*Con aspect-ratio mantengo la proporcion de escenario a 16:9 que es el tamaño de la pantalla*/
+    aspect-ratio: 16 / 9;
+
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 1;
+}
+
+/*PARCELAS---------------------------------------------*/
+
+.parcelas {
+    position: absolute;
+    top: 63%;
+    left: 61%;
+    
+    width: 28%;
+    /*Para que sea cuadrado siempre*/
+    aspect-ratio: 1/1;
+
+    /*Para poder centrarlo*/
+    transform: translate(-50%,-50%);
+    
+    /*Como de momento es fijo 4x4 lo pongo directamente*/
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    gap: 1%;
+}
+
+.parcela {
+    position: relative;
+    min-width: 0;
+    min-height: 0;
+}
+
+/*PLANTAS--------------------------------------*/
+
+.planta{
+    position: absolute;
+    bottom: 10%;
+    left: 5%;
+
+    width: 90%;
+    height: auto;
+
+    cursor: pointer;
+}
+
+/*BARRA SUPERIOR---------------------------------*/
+
+.barra-superior{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 10%;
+
+    padding: 0 2%;
+
+    display: flex;
+    align-items: center;
+    /**/
+    z-index: 10;
+}
+
+/*MENU LATERAL-------------------------------------*/
+
+.menu-lateral{
+    position: absolute;
+
+    left: 8%;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 20%;
+    aspect-ratio: 500/730;
+
+    display: flex;
+    align-items: end;
+    justify-content: center;
+
+    padding: 2%;
+
+    z-index: 10;
+}
+
+.botones-laterales{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.botones-laterales button{
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    gap: 5%;
+    padding: 7%;
+
+    cursor: pointer;
+}
+
+.botones-laterales img{
+    width: 20%;
+    height: 20%;
+}
+
+.botones-laterales p { 
+    font-size: 4vh;
+    font-weight: bold;
+}
+
+/*BOTONES INFERIORES---------------------------------*/
+
+.botones-inferiores{
+    position: absolute;
+    bottom: 1%;
+    left: 49%;
+
+    width: 30%;
+
+    transform: translateX(-10%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 3%;
+
+    z-index: 10;
+}
+
+.botones-inferiores button { 
+    width: 25%;
+    height: 15%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 2.5%;
+    gap: 5px;
+
+    cursor:pointer;
+}
+
+.botones-inferiores img {
+    width: 45%;
+    height: auto;
+}
+
+.botones-inferiores p {
+    font-weight: 700;
+}
+
+/*PANTALLA DE LA TIENDA----------------------------*/
+
+.contenedor-tienda{
+    position: absolute;
+    left: 7%;
+    top: 55%;
+
+    transform: translateY(-50%);
+
+    width: 30%;
+    aspect-ratio: 700/880; /*---------------------------------------------------------------*/
+
+    display: flex;
+    align-items: end;
+    justify-content: center;
+
+    padding: 2%;
+
+    z-index: 10;
+}
+
+.nombre-tienda{
+    position: absolute;
+    top: 20%;
+    left: 39%;
+
+    font-size: 4.5vh;
+}
+
+.dinero-tienda {
+    position: absolute;
+    right: 15%;
+    top: 30%;
+
+    padding: 2%;
+}

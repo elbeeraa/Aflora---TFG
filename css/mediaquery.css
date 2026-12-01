@@ -1,0 +1,45 @@
+@media (max-width: 1300px){
+    /*MENU LATERAL*/
+    /*Cambio el menu lateral para que sea solo los botones y las imagenes*/
+    .menu-lateral{
+        width: auto;
+        height: auto;
+
+        padding: 0;
+        left: 5%;
+        background-image: none;
+    }
+
+    .botones-laterales{
+        width: auto;
+        /*display: flex;
+        flex-direction: column;
+        */
+    }
+
+    .botones-laterales button{
+        width: 10vh;
+        height: 10vh;
+        padding: 0;
+    }
+
+    .botones-laterales p{
+        display: none;
+    }
+
+    .botones-laterales img {
+        width: 80%;
+        height: 80%;
+    }
+
+    /*BOTONES INFERIORES*/
+
+    .botones-inferiores img{
+        display: none;
+    }
+
+    .botones-inferiores{
+        left: 55%;
+        bottom: 4%;
+    }
+}

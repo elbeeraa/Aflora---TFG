@@ -1,0 +1,107 @@
+
+img {
+    image-rendering: pixelated;
+}
+
+/*ESCENARIO JARDIN----------------------------*/
+
+.escenario{
+    background-image: url("/assets/imgs/jardin/fondodefinitivo.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+}
+
+/*PARCELAS----------------------------------------*/
+
+.parcela{
+    background-image: url("/assets/imgs/jardin/parcela.PNG");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+}
+
+/*PLANTAS------------------------------------------*/
+
+.planta{
+    image-rendering: pixelated;
+}
+
+/*BARRA SUPERIOR-------------------------------------*/
+
+.barra-superior{
+    background-color: blanchedalmond;
+    border-bottom: 3px solid rgb(191, 166, 128);
+}
+
+/*MENU LATERAL----------------------------------------*/
+
+.menu-lateral{
+    background-image: url("/assets/imgs/menu/noflores.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+}
+
+.botones-laterales button{
+    /*Le quito la apariencia por defecto del boton para que se vea solo la imagen*/
+    border: none;
+    background: transparent;
+
+    background-image: url("/assets/imgs/botones/botonesLateralCambiado.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+}
+
+/*Al pasar por encima que se vea mas oscuro*/
+.botones-laterales button:hover{
+    filter: brightness(0.75);
+}
+
+/*BOTONES INFERIORES------------------------------------------*/
+
+.botones-inferiores button{
+    /*Quito el estilo por defecto*/
+    border: none;
+    background: transparent;
+
+    background-image: url("/assets/imgs/botones/botones.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+    image-rendering: pixelated;
+}
+
+/*PANTALLA TIENDA----------------------------------------------*/
+
+.contenedor-tienda{
+    background-image: url("/assets/imgs/tienda/tienda-fondo.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+
+    image-rendering: pixelated;
+}
+
+.nombre-tienda {
+    border-bottom: 0.75vh solid #3d2d1f;
+}
+
+.dinero-tienda{
+    background-image: url("/assets/imgs/botones/botonesLateralCambiado.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+}
