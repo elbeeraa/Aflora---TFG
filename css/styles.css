@@ -86,6 +86,10 @@ img {
     filter: brightness(0.75);
 }
 
+.botones-laterales button:active{
+    filter: brightness(0.55);
+}
+
 /*BOTONES INFERIORES------------------------------------------*/
 
 .botones-inferiores button{
@@ -103,6 +107,10 @@ img {
 
 .botones-inferiores button:hover{
     filter: brightness(0.75);
+}
+
+.botones-inferiores button:active{
+    filter: brightness(0.55);
 }
 
 /*PANTALLA TIENDA----------------------------------------------*/
