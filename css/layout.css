@@ -206,8 +206,12 @@
 
 .dinero-tienda {
     position: absolute;
-    right: 15%;
+    right: 10%;
     top: 30%;
 
     padding: 2%;
+}
+
+.dinero-tienda img, .dinero-producto img {
+    width: 35%;
 }
