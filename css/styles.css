@@ -129,10 +129,6 @@ img {
 }
 
 .dinero-tienda{
-    display: flex;
-    gap: 4%;
-    justify-content: center;
-    
     background-image: url("/assets/imgs/botones/botonesLateralCambiado.png");
     background-position: center;
     background-size: 100% 100%;
@@ -142,38 +138,13 @@ img {
 }
 
 .contenedor-productos{
-    display: flex;
-    flex-wrap: wrap;
-    width: 100%;
-    height: 60%;
     background-color: blue;
-    margin: 2vh;
-
-    gap: 4%;
-    
 }
 
 .producto{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    
-    width: 35%;
-    height: 50%;
-    padding: 3%;
     background-color: antiquewhite;
     border-radius: 5%;
     border: 2px solid rgb(47, 36, 19);
 }
 
-.producto > img{
-    width: 70%;
-}
-
-.dinero-producto{
-    display: flex;
-    align-items: center;
-    gap: 5%;
-}
 
