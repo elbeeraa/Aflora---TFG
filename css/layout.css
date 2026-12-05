@@ -223,6 +223,7 @@
 /*CONTENEDOR DE PRODUCTOS TIENDA*/
 
 .contenedor-productos{
+    
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -233,6 +234,10 @@
     padding: 2%;
     margin: 2vh;
     gap: 1%;
+
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-color: #44301c #7a6140;
 }
 
 .producto{
