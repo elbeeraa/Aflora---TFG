@@ -9,7 +9,10 @@
 }
 
 .boton-volver{
-    background-image: url("/assets/imgs/botones/botones.png");
+    border: none;
+    background: transparent;
+
+    background-image: url("/assets/imgs/botones/botonesLateralCambiado.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
