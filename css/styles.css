@@ -79,7 +79,14 @@ img {
 
 /*BARRA DE EXPERIECIA*/
 
+.barra-exp{
+    background-color: rgb(78, 66, 50);
+    border: 2px solid #392e22;
+}
 
+.total-exp{
+     background-color: rgb(150, 238, 165);
+}
 
 .boton-logout{
     border: none;

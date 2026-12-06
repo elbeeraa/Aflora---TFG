@@ -127,6 +127,7 @@
     font-size: clamp(12px, 1.2vw, 20px);
 }
 
+/*BARRA DE EXPERIENCIA*/
 .contenedor-exp {
     display: flex;
     flex-direction: column;
@@ -138,23 +139,17 @@
 .barra-exp {
     width: 100%;
     height: 15px;
-
-    background-color: rgb(78, 66, 50);
-    border: 2px solid #392e22;
 }
 
+/*Luego para cambiar el porcentaje solo hay que cambiar el width*/
 .total-exp {
     width: 25%;
     height: 100%;
-
-    background-color: rgb(150, 238, 165);
 }
 
 .foto-perfil{
-    width: 30%;
-    width: 30%;
+    width: clamp(50px,4.5vw,100px);
     aspect-ratio: 1/1;
-    flex-shrink: 0;
 }
 
 .contenedor-barra-der{
@@ -244,11 +239,12 @@
 .botones-inferiores{
     position: absolute;
     bottom: 2%;
-    left: 52%;
+    right: 9%;
 
-    width: clamp(280px, 30vw, 580px);
+    width: 30%;
 
-    transform: translateX(-10%);
+    /*El transform mueve el porcentaje de px respecto a su padre*/
+    transform: translateX(-50%);
 
     display: flex;
     justify-content: center;
@@ -274,12 +270,11 @@
 }
 
 .botones-inferiores img {
-    width: clamp(25px, 60%, 40px);
-    height: auto;
+    width: clamp(25px, 2.5vw, 40px);
 }
 
 .botones-inferiores p {
-    font-size: clamp(11px, 22px, 30px);
+    font-size: clamp(10px, 1vw, 30px);
     font-weight: bold;
 }
 
