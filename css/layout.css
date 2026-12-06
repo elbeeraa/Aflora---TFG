@@ -1,9 +1,7 @@
-
-
 /*BOTON VOLVER---------------------------------------*/
 .boton-volver{
     position: absolute;
-    left: 9%;
+    left: 40%;
     bottom: 6%;
 
     width: clamp(100px, 5vw, 200px);
@@ -367,3 +365,49 @@
     gap: 5%;
 }
 
+/*VENTANA DEL INVENTARIO-----------------------------------------------------*/
+
+.contenedor-inventario{
+    position: absolute;
+    left: 6%;
+    top: 55%;
+
+    transform: translateY(-50%);
+
+    width: clamp(300px, 30vw, 580px);
+    aspect-ratio: 800/880; /*---------------------------------------------------------------*/
+
+    display: flex;
+    align-items: end;
+    justify-content: center;
+
+    padding: 2%;
+
+    z-index: 10;
+}
+
+.nombre-inventario{
+    position: absolute;
+    top: 10%;
+    left: 38%;
+
+    font-size: clamp(18px, 2vw, 32px);
+}
+
+.productos-inventario{
+    position: absolute;
+    bottom: 19%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    width: 83%;
+    height: 55%;
+
+    padding: 2%;
+    gap: 1%;
+
+    overflow-y: scroll;
+    overflow-x: hidden;
+    scrollbar-color: #9b764f #eac493;
+}

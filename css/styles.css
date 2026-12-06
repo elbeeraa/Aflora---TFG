@@ -146,12 +146,12 @@ img {
     background-image: url("/assets/imgs/tienda/tienda-fondo.png");
     background-position: center;
     background-repeat: no-repeat;
-    background-size: 100% 100%;
+    background-size: cover;
 
     image-rendering: pixelated;
 }
 
-.nombre-tienda {
+.nombre-tienda, .nombre-inventario {
     border-bottom: 0.75vh solid #3d2d1f;
     font-weight: bold;
 }
@@ -170,6 +170,17 @@ img {
     background-color: antiquewhite;
     border-radius: 5%;
     border: 2px solid rgb(47, 36, 19);
+}
+
+/*INVENTARIO*/
+
+.contenedor-inventario{
+    background-image: url("/assets/imgs/inventario/inventarioFondo.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated; 
 }
 
 
