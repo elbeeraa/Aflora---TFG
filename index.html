@@ -88,22 +88,22 @@
         <div class="menu-lateral">
 
             <nav class="botones-laterales">
-                <button type="button">
+                <button type="button" class="boton">
                     <img src="assets/imgs/iconos/perfil.png" alt="">
                     <p>Perfil</p>
                 </button>
 
-                <button type="button" id="botonAbrirTienda">
+                <button type="button" id="botonAbrirTienda" class="boton">
                     <img src="assets/imgs/iconos/tienda.png" alt="">
                     <p>Tienda</p>
                 </button>
 
-                <button type="button">
+                <button type="button" class="boton">
                     <img src="assets/imgs/iconos/inventario.png" alt="">
                     <p>Inventario</p>
                 </button>
 
-                <button type="button">
+                <button type="button" class="boton">
                     <img src="assets/imgs/iconos/ajustes.png" alt="">
                     <p>Ajustes</p>
                 </button>
@@ -111,10 +111,11 @@
 
         </div>
 
-        <div class="contenedor-tienda">
+        <div class="contenedor-tienda oculto">
             <div class="nombre-tienda">
                 <p>Tienda</p>
             </div>
+            <button class="boton-volver boton"></button>
             <div class="dinero-tienda">
                 <img src="/assets/imgs/iconos/moneda.png" alt="">
                 <p>500</p>
@@ -181,22 +182,23 @@
         <!-- BOTONES INFERIORES -->
         <div class="botones-inferiores">
 
-            <button type="button">
+            <button type="button" class="boton">
                 <img src="assets/imgs/iconos/regar.png" alt="">
                 <p>Regar</p>
             </button>
 
-            <button type="button">
+            <button type="button" class="boton">
                 <img src="assets/imgs/iconos/plantar.png" alt="">
                 <p>Plantar</p>
             </button>
 
-            <button type="button">
+            <button type="button" class="boton">
                 <img src="assets/imgs/iconos/desechar.png" alt="">
                 <p>Retirar</p>
             </button>
         </div>
     </div>
     <script src="/js/jardin.js" defer></script>
+    <script src="/js/volver.js" defer></script>
 </body>
 </html>

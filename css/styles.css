@@ -1,4 +1,27 @@
 
+/*No va*/
+.boton:active{
+    filter: brightness(0.55);
+}
+
+.boton:hover{
+     filter: brightness(0.75);
+}
+
+.boton-volver{
+    background-image: url("/assets/imgs/botones/botones.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
+    cursor: pointer;
+}
+
+.oculto{
+    display: none;
+}
+
 img {
     image-rendering: pixelated;
 }
@@ -81,15 +104,6 @@ img {
     image-rendering: pixelated;
 }
 
-/*Al pasar por encima que se vea mas oscuro*/
-.botones-laterales button:hover{
-    filter: brightness(0.75);
-}
-
-.botones-laterales button:active{
-    filter: brightness(0.55);
-}
-
 /*BOTONES INFERIORES------------------------------------------*/
 
 .botones-inferiores button{
@@ -103,14 +117,6 @@ img {
     background-size: 100% 100%;
 
     image-rendering: pixelated;
-}
-
-.botones-inferiores button:hover{
-    filter: brightness(0.75);
-}
-
-.botones-inferiores button:active{
-    filter: brightness(0.55);
 }
 
 /*PANTALLA TIENDA----------------------------------------------*/
@@ -137,9 +143,6 @@ img {
     image-rendering: pixelated;
 }
 
-.contenedor-productos{
-   
-}
 
 .producto{
     background-color: antiquewhite;
