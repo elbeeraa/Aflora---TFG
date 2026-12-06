@@ -83,14 +83,55 @@
     left: 0;
 
     width: 100%;
-    height: 10%;
-
-    padding: 0 2%;
+    height: 12%;
+    font-size: 3vh;
 
     display: flex;
     align-items: center;
-    /**/
+    justify-content: space-between;
+
+    padding: 2%;
+ 
     z-index: 10;
+}
+
+.contenedor-barra-izq{
+    display: flex;
+    align-items: center;
+
+    width: auto;
+    height: 100%;
+
+    gap: 10%;
+}
+
+.foto-perfil{
+    width: 45%;
+    aspect-ratio: 1/1;
+}
+
+.contenedor-barra-der{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    width: 15%;
+    height: 100%;
+    gap: 10%;
+}
+
+.dinero-perfil{
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+
+.dinero-perfil img{
+    width: 55%;
+}
+
+.boton-logout{
+    width: 20%;
+    aspect-ratio: 1/1;
 }
 
 /*MENU LATERAL-------------------------------------*/
@@ -140,7 +181,6 @@
 
 .botones-laterales p { 
     font-size: 4vh;
-    font-weight: bold;
 }
 
 /*BOTONES INFERIORES---------------------------------*/

@@ -79,8 +79,22 @@ img {
 /*BARRA SUPERIOR-------------------------------------*/
 
 .barra-superior{
-    background-color: blanchedalmond;
-    border-bottom: 3px solid rgb(191, 166, 128);
+    background-color: rgb(229, 203, 163);
+    border-bottom: 4px solid rgb(64, 52, 34);
+    font-weight: bold;
+}
+
+
+.boton-logout{
+    border: none;
+    background: transparent;
+
+    background-image: url("/assets/imgs/perfil/logout.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated;
 }
 
 /*MENU LATERAL----------------------------------------*/
@@ -103,6 +117,7 @@ img {
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
+    font-weight: bold;
 
     image-rendering: pixelated;
 }
@@ -135,6 +150,7 @@ img {
 
 .nombre-tienda {
     border-bottom: 0.75vh solid #3d2d1f;
+    font-weight: bold;
 }
 
 .dinero-tienda{
