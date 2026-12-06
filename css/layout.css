@@ -3,13 +3,12 @@
 /*BOTON VOLVER---------------------------------------*/
 .boton-volver{
     position: absolute;
-    left: 10%;
-    bottom: 5%;
+    left: 9%;
+    bottom: 6%;
 
-    width: 15%;
+    width: clamp(100px, 5vw, 200px);
     height: 7%;
-
-    font-size: 2.5vh;
+    font-size: clamp(12px, 1vw, 20px);
 }
 
 /*CONTENEDOR APP-----------------------------------*/
@@ -17,13 +16,14 @@
     position: relative;
     width: 100%;
     height: 100%;
+
     overflow: hidden;
 }
 
 /*ESCENARIO JARDIN---------------------------------*/
 .escenario { 
     position: absolute;
-    width: max(100vw, 177.7778dvh);
+    width: max(100vw, 177.7778dvh);/*ESTO-----------------------------------*/
    /* width: 100%; Si dejo esto asi al ponerlo a mitad de la pantalla se ve mal*/
     /*Con aspect-ratio mantengo la proporcion de escenario a 16:9 que es el tamaño de la pantalla*/
     aspect-ratio: 16 / 9;
@@ -60,6 +60,17 @@
     position: relative;
     min-width: 0;
     min-height: 0;
+    cursor: pointer;
+}
+
+.seleccionar{
+    display: none;
+    width: 100%;
+    height: 90%;
+}
+
+.parcela:hover .seleccionar{
+    display: block;
 }
 
 /*PLANTAS--------------------------------------*/
@@ -83,17 +94,18 @@
     left: 0;
 
     width: 100%;
-    height: 12%;
-    font-size: 3vh;
+    height: clamp(65px, 12vh, 110px);
+    font-size: clamp(14px, 1.5vw, 24px);
 
     display: flex;
     align-items: center;
     justify-content: space-between;
 
-    padding: 2%;
+    padding: 0 2.5%;
  
     z-index: 10;
 }
+
 
 .contenedor-barra-izq{
     display: flex;
@@ -102,37 +114,82 @@
     width: auto;
     height: 100%;
 
-    gap: 10%;
+    gap: clamp(8px, 1vw, 18px);
+
+    flex-shrink: 0;
+}
+
+.contenedor-perfil{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    font-size: clamp(12px, 1.2vw, 20px);
+}
+
+.contenedor-exp {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    width: clamp(100px, 12vw, 180px);
+}
+
+.barra-exp {
+    width: 100%;
+    height: 15px;
+
+    background-color: rgb(78, 66, 50);
+    border: 2px solid #392e22;
+}
+
+.total-exp {
+    width: 25%;
+    height: 100%;
+
+    background-color: rgb(150, 238, 165);
 }
 
 .foto-perfil{
-    width: 45%;
+    width: 30%;
+    width: 30%;
     aspect-ratio: 1/1;
+    flex-shrink: 0;
 }
 
 .contenedor-barra-der{
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    width: 15%;
+
+    width: auto;
     height: 100%;
-    gap: 10%;
+    gap: clamp(10px, 1.5vw, 25px);
+
+    margin-left: auto;
+    flex-shrink: 0;
 }
 
 .dinero-perfil{
     display: flex;
     align-items: center;
-    gap: 5%;
+    justify-content: center;
+    gap: clamp(6px, 0.7vw, 12px);
+    font-size: clamp(15px, 1.5vw, 24px);
 }
 
 .dinero-perfil img{
-    width: 55%;
+    width: clamp(20px, 2vw, 36px);
+    height: auto;
 }
 
 .boton-logout{
-    width: 20%;
+    display: block;
+    width: clamp(36px, 3vw, 52px);
     aspect-ratio: 1/1;
+    flex-shrink: 0;
 }
+
 
 /*MENU LATERAL-------------------------------------*/
 
@@ -143,11 +200,11 @@
     top: 50%;
     transform: translateY(-50%);
 
-    width: 20%;
+    width: clamp(240px, 20vw, 400px);
     aspect-ratio: 500/730;
 
     display: flex;
-    align-items: end;
+    align-items: flex-end;
     justify-content: center;
 
     padding: 2%;
@@ -163,6 +220,7 @@
 
 .botones-laterales button{
     width: 100%;
+    min-height: clamp(38px, 4.8vh, 58px);
 
     display: flex;
     align-items: center;
@@ -170,8 +228,6 @@
 
     gap: 5%;
     padding: 7%;
-
-    cursor: pointer;
 }
 
 .botones-laterales img{
@@ -180,17 +236,17 @@
 }
 
 .botones-laterales p { 
-    font-size: 4vh;
+    font-size: clamp(30px, 2vw, 17px);
 }
 
 /*BOTONES INFERIORES---------------------------------*/
 
 .botones-inferiores{
     position: absolute;
-    bottom: 1%;
-    left: 49%;
+    bottom: 2%;
+    left: 52%;
 
-    width: 30%;
+    width: clamp(280px, 30vw, 580px);
 
     transform: translateX(-10%);
 
@@ -204,8 +260,7 @@
 }
 
 .botones-inferiores button { 
-    width: 25%;
-    height: 15%;
+    aspect-ratio: 5 / 1;
 
     display: flex;
     flex-direction: column;
@@ -219,12 +274,13 @@
 }
 
 .botones-inferiores img {
-    width: 45%;
+    width: clamp(25px, 60%, 40px);
     height: auto;
 }
 
 .botones-inferiores p {
-    font-weight: 700;
+    font-size: clamp(11px, 22px, 30px);
+    font-weight: bold;
 }
 
 /*PANTALLA DE LA TIENDA----------------------------*/
@@ -236,7 +292,7 @@
 
     transform: translateY(-50%);
 
-    width: 35%;
+    width: clamp(300px, 30vw, 580px);
     aspect-ratio: 800/880; /*---------------------------------------------------------------*/
 
     display: flex;
@@ -253,7 +309,7 @@
     top: 20%;
     left: 42%;
 
-    font-size: 4.5vh;
+    font-size: clamp(18px, 2vw, 32px);
 }
 
 .dinero-tienda {
@@ -262,10 +318,11 @@
     top: 25%;
 
     display: flex;
-    gap: 4%;
+    gap: 10%;
     justify-content: center;
 
     padding: 2%;
+    font-size: larger;
 }
 
 .dinero-tienda img, .dinero-producto img {
@@ -282,7 +339,7 @@
     justify-content: space-between;
 
     width: 85%;
-    height: 45vh;
+    height: 50%;
 
     padding: 2%;
     margin: 2vh;

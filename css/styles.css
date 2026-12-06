@@ -54,19 +54,11 @@ img {
     cursor: pointer;
 }
 
-.parcela:hover .seleccionar{
-    display: block;
-}
 
 .parcela:active{
     filter: brightness(0.75);
 }
 
-.seleccionar{
-    display: none;
-    width: 100%;
-    height: 90%;
-}
 
 /*PLANTAS------------------------------------------*/
 
@@ -83,6 +75,10 @@ img {
     border-bottom: 4px solid rgb(64, 52, 34);
     font-weight: bold;
 }
+
+
+/*BARRA DE EXPERIECIA*/
+
 
 
 .boton-logout{
@@ -168,5 +164,6 @@ img {
     border-radius: 5%;
     border: 2px solid rgb(47, 36, 19);
 }
+
 
 

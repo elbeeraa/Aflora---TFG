@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,8 +9,9 @@
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/mediaquery.css">
-    
+
 </head>
+
 <body>
     <div class="app">
         <!-- ESCENARIO PRINCIPAL JARDIN -->
@@ -21,45 +23,32 @@
                     <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
                 <div class="parcela">
-                   <img class="planta" src="/assets/imgs/plantas/mediano.png" alt="">
-                   <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt=""> 
-                </div>
-                <div class="parcela">
-                    <img class="planta" src="/assets/imgs/plantas/peque.png" alt=""> 
+                    <img class="planta" src="/assets/imgs/plantas/mediano.png" alt="">
                     <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
                 <div class="parcela">
-                   <img class="planta" src="/assets/imgs/plantas/fresas.png" alt=""> 
-                   <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
+                    <img class="planta" src="/assets/imgs/plantas/peque.png" alt="">
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
+                </div>
+                <div class="parcela">
+                    <img class="planta" src="/assets/imgs/plantas/fresas.png" alt="">
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
 
                 <div class="parcela">
-                   <img class="planta" src="/assets/imgs/plantas/girasol.png" alt="">
-                   <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">  
+                    <img class="planta" src="/assets/imgs/plantas/girasol.png" alt="">
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
                 <div class="parcela">
                     <img class="planta" src="/assets/imgs/plantas/zanahoria.png" alt="">
-                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt=""> 
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
                 <div class="parcela">
                     <img class="planta" src="/assets/imgs/plantas/marchita.png" alt="">
-                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt=""> 
-                </div>
-                <div class="parcela">
-                   <img class="planta" src="/assets/imgs/plantas/lavanda.png" alt="">
-                   <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">  
-                </div>
-
-                <div class="parcela">
                     <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
                 <div class="parcela">
-                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
-                </div>
-                <div class="parcela">
-                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
-                </div>
-                <div class="parcela">
+                    <img class="planta" src="/assets/imgs/plantas/lavanda.png" alt="">
                     <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
 
@@ -70,7 +59,20 @@
                     <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
                 <div class="parcela">
-                   <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt=""> 
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
+                </div>
+                <div class="parcela">
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
+                </div>
+
+                <div class="parcela">
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
+                </div>
+                <div class="parcela">
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
+                </div>
+                <div class="parcela">
+                    <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
                 </div>
                 <div class="parcela">
                     <img class="seleccionar" src="/assets/imgs/jardin/seleccionar.PNG" alt="">
@@ -85,8 +87,12 @@
                 <img class="foto-perfil" src="/assets/imgs/perfil/perfil2.png" alt="">
                 <div class="contenedor-perfil">
                     <p>Elvira</p>
-                    <!-- Aqui faltaria una barra de exp -->
-                    <p>Nivel 5</p>
+                    <div class="contenedor-exp">
+                        <p>Nivel 5</p>
+                        <div class="barra-exp">
+                            <div class="total-exp"></div>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div class="contenedor-barra-der">
@@ -166,7 +172,7 @@
                         <img src="/assets/imgs/iconos/moneda.png" alt="">
                         <p>120</p>
                     </div>
-                </div> 
+                </div>
                 <div class="producto">
                     <p>Lavanda</p>
                     <img src="assets/imgs/semillas/semillasLavanda.png" alt="">
@@ -182,14 +188,15 @@
                         <img src="/assets/imgs/iconos/moneda.png" alt="">
                         <p>120</p>
                     </div>
-                </div> <div class="producto">
+                </div>
+                <div class="producto">
                     <p>Lavanda</p>
                     <img src="assets/imgs/semillas/semillasLavanda.png" alt="">
                     <div class="dinero-producto">
                         <img src="/assets/imgs/iconos/moneda.png" alt="">
                         <p>120</p>
                     </div>
-                </div> 
+                </div>
             </div>
         </div>
 
@@ -215,4 +222,5 @@
     <script src="/js/jardin.js" defer></script>
     <script src="/js/volver.js" defer></script>
 </body>
+
 </html>
