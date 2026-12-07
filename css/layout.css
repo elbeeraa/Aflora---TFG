@@ -1,7 +1,6 @@
 /*BOTON VOLVER---------------------------------------*/
 .boton-volver{
     position: absolute;
-    left: 40%;
     bottom: 6%;
 
     width: clamp(100px, 5vw, 200px);
@@ -294,6 +293,8 @@
 
     padding: 2%;
 
+    font-size: clamp(15px,1.2vw,100px);
+
     z-index: 10;
 }
 
@@ -308,18 +309,22 @@
 .dinero-tienda {
     position: absolute;
     right: 12%;
-    top: 25%;
+    top: 27%;
+
+    width: auto;
 
     display: flex;
     gap: 10%;
     justify-content: center;
+    align-items: center;
 
-    padding: 2%;
-    font-size: larger;
+    padding: 2% 3%;
+    font-size: clamp(10px,1.2vw,100px);
 }
 
-.dinero-tienda img, .dinero-producto img {
-    width: 30%;
+.dinero-tienda img {
+    width: clamp(10px,1.5vw,50px);
+    aspect-ratio: 1/1;
 }
 
 /*CONTENEDOR DE PRODUCTOS TIENDA*/
@@ -356,7 +361,11 @@
 }
 
 .producto > img{
-    width: 70%;
+    width: clamp(25px,3vw,100px);
+}
+
+.dinero-producto img{
+    width: clamp(15px,1.3vw,50px);
 }
 
 .dinero-producto{
