@@ -84,8 +84,8 @@
         <!-- BARRA SUPERIOR -->
         <header class="barra-superior">
             <div class="contenedor-barra-izq">
-                <img class="foto-perfil" src="/assets/imgs/perfil/perfil2.png" alt="">
-                <div class="contenedor-perfil">
+                <img class="nav-foto-perfil" src="/assets/imgs/perfil/perfil2.png" alt="">
+                <div class="nav-contenedor-perfil">
                     <p>Elvira</p>
                     <div class="contenedor-exp">
                         <p>Nivel 5</p>
@@ -108,7 +108,7 @@
         <div class="menu-lateral">
 
             <nav class="botones-laterales">
-                <button type="button" class="boton">
+                <button type="button" class="boton" id="botonAbrirPerfil">
                     <img src="assets/imgs/iconos/perfil.png" alt="">
                     <p>Perfil</p>
                 </button>
@@ -123,7 +123,7 @@
                     <p>Inventario</p>
                 </button>
 
-                <button type="button" class="boton">
+                <button type="button" class="boton" id="botonAbrirAjustes">
                     <img src="assets/imgs/iconos/ajustes.png" alt="">
                     <p>Ajustes</p>
                 </button>
@@ -244,6 +244,14 @@
                     <p>x1</p>
                 </div>
             </div>
+        </div>
+
+        <div class="contenedor-perfil oculto">
+            <div class="nombre">
+                <p>Perfil</p>
+            </div>
+            <button class="boton-volver boton">Volver</button>
+            <img src="assets/imgs/perfil/perfil1.png" alt="">  
         </div>
 
         <!-- BOTONES INFERIORES -->

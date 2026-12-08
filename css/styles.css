@@ -165,12 +165,13 @@ img {
     image-rendering: pixelated;
 }
 
-
+/*
 .producto{
     background-color: antiquewhite;
     border-radius: 5%;
     border: 2px solid rgb(47, 36, 19);
 }
+*/
 
 /*INVENTARIO*/
 
@@ -183,5 +184,25 @@ img {
     image-rendering: pixelated; 
 }
 
+/*PRUEBAS*/
+.producto{
+    background-image: url("/assets/imgs/inventario/claro-total.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated; 
+}
+
+/*PERFIL-----------------------------------------------------*/
+
+.contenedor-perfil{
+    background-image: url("/assets/imgs/perfil/perfilFondo.png");
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+    image-rendering: pixelated; 
+}
  
 
