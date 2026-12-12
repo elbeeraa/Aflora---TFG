@@ -1,18 +1,19 @@
 
+
 /*No va*/
-.boton:active{
+.boton:active {
     filter: brightness(0.55);
 }
 
-.boton:hover{
-     filter: brightness(0.75);
+.boton:hover {
+    filter: brightness(0.75);
 }
 
-.boton-volver{
+.boton-volver {
     border: none;
     background: transparent;
 
-    background-image: url("/assets/imgs/botones/botonesLateralCambiado.png");
+    background-image: url("../assets/imgs/botones/botonesLateralCambiado.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -21,7 +22,7 @@
     cursor: pointer;
 }
 
-.oculto{
+.oculto {
     display: none;
 }
 
@@ -31,8 +32,8 @@ img {
 
 /*ESCENARIO JARDIN----------------------------*/
 
-.escenario{
-    background-image: url("/assets/imgs/jardin/fondodefinitivo.png");
+.escenario {
+    background-image: url("../assets/imgs/jardin/fondodefinitivo.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -42,9 +43,9 @@ img {
 
 /*PARCELAS----------------------------------------*/
 
-.parcela{
+.parcela {
     position: relative;
-    background-image: url("/assets/imgs/jardin/parcela.PNG");
+    background-image: url("../assets/imgs/jardin/parcela.PNG");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -54,15 +55,13 @@ img {
     cursor: pointer;
 }
 
-
-.parcela:active{
+.parcela:active {
     filter: brightness(0.75);
 }
 
-
 /*PLANTAS------------------------------------------*/
 
-.planta{
+.planta {
     position: absolute;
     bottom: 25%;
     image-rendering: pixelated;
@@ -70,29 +69,28 @@ img {
 
 /*BARRA SUPERIOR-------------------------------------*/
 
-.barra-superior{
+.barra-superior {
     background-color: rgb(229, 203, 163);
     border-bottom: 4px solid rgb(64, 52, 34);
     font-weight: bold;
 }
 
-
 /*BARRA DE EXPERIECIA*/
 
-.barra-exp{
+.barra-exp {
     background-color: rgb(78, 66, 50);
     border: 2px solid #392e22;
 }
 
-.total-exp{
-     background-color: rgb(150, 238, 165);
+.total-exp {
+    background-color: rgb(150, 238, 165);
 }
 
-.boton-logout{
+.boton-logout {
     border: none;
     background: transparent;
 
-    background-image: url("/assets/imgs/perfil/logout.png");
+    background-image: url("../assets/imgs/perfil/logout.png");
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -102,8 +100,8 @@ img {
 
 /*MENU LATERAL----------------------------------------*/
 
-.menu-lateral{
-    background-image: url("/assets/imgs/menu/noflores.png");
+.menu-lateral {
+    background-image: url("../assets/imgs/menu/noflores.png");
     background-size: 100% 100%;
     background-position: center;
     background-repeat: no-repeat;
@@ -111,12 +109,12 @@ img {
     image-rendering: pixelated;
 }
 
-.botones-laterales button{
+.botones-laterales button {
     /*Le quito la apariencia por defecto del boton para que se vea solo la imagen*/
     border: none;
     background: transparent;
 
-    background-image: url("/assets/imgs/botones/botonesLateralCambiado.png");
+    background-image: url("../assets/imgs/botones/botonesLateralCambiado.png");
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -127,12 +125,12 @@ img {
 
 /*BOTONES INFERIORES------------------------------------------*/
 
-.botones-inferiores button{
+.botones-inferiores button {
     /*Quito el estilo por defecto*/
     border: none;
     background: transparent;
 
-    background-image: url("/assets/imgs/botones/botones.png");
+    background-image: url("../assets/imgs/botones/botones.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: 100% 100%;
@@ -142,8 +140,8 @@ img {
 
 /*PANTALLA TIENDA----------------------------------------------*/
 
-.contenedor-tienda{
-    background-image: url("/assets/imgs/tienda/tienda-fondo.png");
+.contenedor-tienda {
+    background-image: url("../assets/imgs/tienda/tienda-fondo.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -156,8 +154,8 @@ img {
     font-weight: bold;
 }
 
-.dinero-tienda{
-    background-image: url("/assets/imgs/botones/botonesLateralCambiado.png");
+.dinero-tienda {
+    background-image: url("../assets/imgs/botones/botonesLateralCambiado.png");
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
@@ -175,34 +173,32 @@ img {
 
 /*INVENTARIO*/
 
-.contenedor-inventario{
-    background-image: url("/assets/imgs/inventario/inventarioFondo.png");
+.contenedor-inventario {
+    background-image: url("../assets/imgs/inventario/inventarioFondo.png");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
 
-    image-rendering: pixelated; 
+    image-rendering: pixelated;
 }
 
 /*PRUEBAS*/
-.producto{
-    background-image: url("/assets/imgs/inventario/claro-total.png");
+.producto {
+    background-image: url("../assets/imgs/inventario/claro-total.png");
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
 
-    image-rendering: pixelated; 
+    image-rendering: pixelated;
 }
 
 /*PERFIL-----------------------------------------------------*/
 
-.contenedor-perfil{
-    background-image: url("/assets/imgs/perfil/perfilFondo.png");
+.contenedor-perfil {
+    background-image: url("../assets/imgs/perfil/perfilFondo.png");
     background-position: center;
     background-size: 100% 100%;
     background-repeat: no-repeat;
 
-    image-rendering: pixelated; 
+    image-rendering: pixelated;
 }
- 
-

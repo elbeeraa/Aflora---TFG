@@ -1,7 +1,7 @@
 /*TIPOGRAFÍAS-------------------------------------*/
 @font-face {
     font-family: 'pixel';
-    src: url('/assets/tipografias/pixel.otf');
+    src: url('../assets/tipografias/pixel.otf');
     font-weight: normal;
     font-style: normal;
 }
