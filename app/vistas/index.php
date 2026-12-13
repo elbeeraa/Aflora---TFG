@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -310,14 +309,42 @@
         <!-- PERFIL -->
         <div class="contenedor-perfil oculto">
 
-            <div class="nombre">
+            <div class="nombre-perfil">
                 <p>Perfil</p>
             </div>
 
             <button class="boton-volver boton">Volver</button>
 
-            <img src="../assets/imgs/perfil/perfil1.png" alt="">
+            <div class="contenedor-informacion-perfil">
+                <img src="../assets/imgs/perfil/perfil1.png" alt="">
+                <div>
+                    <p>Elvira</p>
+                    <p>Nivel 5</p>
+                    <p>Experiencia 12/1000</p>
+                </div>
+            </div>
 
+            <div>
+                <img src="" alt="">
+            </div>
+
+            <div class="contenedor-estadisticas-perfil">
+                    <div class="estadisticas-perfil">
+                        <img src="../assets/imgs/iconos/plantar.png" alt="">
+                        <p>Plantas cultivadas</p>
+                        <p>24</p>
+                    </div>
+                    <div class="estadisticas-perfil">
+                        <img src="../assets/imgs/iconos/plantar.png" alt="">
+                        <p>Cosechas obtenidas</p>
+                        <p>18</p>
+                    </div>
+                    <div class="estadisticas-perfil">
+                        <img src="../assets/imgs/iconos/moneda.png" alt="">
+                        <p>Monedas ganadas</p>
+                        <p>700</p>
+                    </div>
+            </div>
         </div>
 
 
@@ -348,4 +375,5 @@
     <script src="../js/volver.js" defer></script>
 
 </body>
+
 </html>
