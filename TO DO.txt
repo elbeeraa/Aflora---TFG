@@ -4,3 +4,5 @@
     - INVENTARIO
     - PERFIL
     - ADMIN
+
+http://localhost/aflora/app/vistas/index.php
